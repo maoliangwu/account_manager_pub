@@ -1,0 +1,11 @@
+{
+  "appId": "com.wealthmanager.app",
+  "appName": "财富管家",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http"
+  },
+  "android": {
+    "backgroundColor": "#F5F7FB"
+  }
+}
